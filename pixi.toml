@@ -5,7 +5,7 @@
 
 [workspace]
 name = "tempo2-feedstock"
-version = "2026.11.6"  # conda-smithy version used to generate this file
+version = "2026.12.2"  # conda-smithy version used to generate this file
 description = "Pixi configuration for conda-forge/tempo2-feedstock"
 authors = ["@conda-forge/tempo2"]
 channels = ["conda-forge"]
